@@ -2,19 +2,19 @@ ARhythm/
 ├ app.js                          // Entry point for the app
 ├─ js/
 ├── splashmenu.js                 // Splash Screen & Launch button for menu
-├── main.js                       // AR Scene where all the Viro Components are rendered 
+├── main.js                       // Main game loop
 ├── component/
-│   ├── sounds.js                 // AR Initialization animation
+│   ├── sounds.js                 // soundfx & music handling
 │   └── beatlogic.js              // Buttons used in the bottom-left menu switching listview contents between Portals, Objects, Effect 
 ├── effects/
-│   └── effects.js                // Post Processing effects and Particle Emitters list
+│   └── effects.js                // Post Processing effects and Particle Emitter
 ├── model/
 │   ├── EffectItems.js            // Data model for Effects
 │   ├── ModelItems.js             // Data model for Models (Objects)
 │   └── emitters
-│       ├── GlowEmitter.js        // Particle Emitter for "flame" on top of birthday cake 
-│       ├── ExplosionEmitter.js   // Particle Emitter for "smoke" coming out from Angry Emoji's ears 
-│       └── ParticleEmitter.js    // Helper function to add above particle emitters to birthday cake and emoji models
+│       ├── GlowEmitter.js        // Particle Emitter for "glow"
+│       ├── ExplosionEmitter.js   // Particle Emitter for "explosion"
+│       └── ParticleEmitter.js    // Helper function to add above particle emitters
 ├── redux/
 │   ├── EffectsConstants.js
 │   ├── LoadingStateConstants.js
@@ -24,5 +24,5 @@ ARhythm/
 │   └── reducers
 │       ├── arobjects.js          // Redux store / reducers for Viro components in AR Scene
 │       ├── index.js              // Combining arobjects.js and ui.js reducers
-│       └── ui.js                 // Redux store / reducers for 2D UI components
+│       └── ui.js                 // Redux store / reducers for UI components
 └── res
